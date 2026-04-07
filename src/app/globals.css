@@ -10,6 +10,13 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  /* UMaT Brand Colors */
+  --color-primary: #003087;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #C5A000;
+  --color-secondary-foreground: #ffffff;
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
